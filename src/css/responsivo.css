@@ -1,0 +1,48 @@
+@media(max-width: 1200px){
+    .conteudo-principal .quem-somos .conteudo{
+        flex-direction: column;
+        text-align: center;
+        padding: 100px 30px;
+    }
+
+    .conteudo-principal .quem-somos .conteudo .imagem{
+        display: none;
+    }
+
+    .conteudo-principal .quem-somos .conteudo .informacoes {
+        width: 100%;
+    }
+}
+
+@media(max-width: 940px){
+    .roda-pe .navegacao{
+        flex-direction: column;
+    }
+
+    .roda-pe .navegacao .logo{
+        margin-bottom: 30px;
+        margin-right: 35px;
+    }
+}
+
+@media(max-width: 900px){
+    .conteudo-principal .paineis{
+        height: 500px;
+    }
+}
+
+@media(max-width: 624px){
+    /* CABECALHO */
+    .cabecalho{
+        flex-direction: column;
+    }
+
+    .cabecalho .logo{
+        margin-bottom: 30px;
+    }
+
+    .cabecalho .menu .item a{
+        font-size: calc(0.6em + 1vw);
+    }
+}
+
